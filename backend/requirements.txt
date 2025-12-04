@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sentence-transformers
+aiokafka
+redis
+weaviate-client
+clickhouse-driver
+sqlalchemy
+psycopg2-binary
+google-generativeai
